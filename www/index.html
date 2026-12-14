@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>دفتر فروش روزانه</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- منوی اصلی -->
+<section id="menu" class="screen active">
+  <button class="sun-btn" aria-label="روشنایی">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><g stroke-width="2" stroke-linecap="round"><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></g></svg>
+  </button>
+  <div class="menu-box">
+    <h1>دفتر فروش روزانه</h1>
+    <p id="menuDate"></p>
+    <button id="openBook" class="big-btn">دفتر امروز</button>
+    <button id="openArchive" class="big-btn alt">بایگانی</button>
+  </div>
+</section>
+
+<!-- دفتر روزانه -->
+<section id="book" class="screen">
+  <div class="topbar">
+    <button id="bookBack" class="small-btn">منوی اصلی</button>
+    <button class="sun-btn" aria-label="روشنایی">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><g stroke-width="2" stroke-linecap="round"><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></g></svg>
+    </button>
+  </div>
+
+  <div class="page-wrap">
+    <div class="page" id="page">
+      <h2 class="page-title">دفتر فروش روزانه</h2>
+      <div class="date-line">
+        تاریخ: <span id="dateText"></span>
+        <span class="sep">|</span>
+        روز: <span id="dayText"></span>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th class="c-row">ردیف</th>
+              <th class="c-profit">سود</th>
+              <th class="c-desc">شرح</th>
+              <th class="c-cust">نام مشتری</th>
+              <th class="c-qty">تعداد</th>
+              <th class="c-fee">فی</th>
+              <th class="c-total">جمع کل</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+
+      <div class="totals">
+        <div class="total-box"><span>جمع سود</span><b id="sumProfit">0</b></div>
+        <div class="total-box"><span>جمع کل فروش</span><b id="sumSales">0</b></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="flipbar">
+    <button id="nextDay" class="flip-btn">روز بعد ›</button>
+    <button id="todayBtn" class="small-btn">امروز</button>
+    <button id="prevDay" class="flip-btn">‹ روز قبل</button>
+  </div>
+</section>
+
+<!-- بایگانی -->
+<section id="archive" class="screen">
+  <div class="topbar">
+    <button id="archiveBack" class="small-btn">برگشت به منوی اصلی</button>
+    <button class="sun-btn" aria-label="روشنایی">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><g stroke-width="2" stroke-linecap="round"><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></g></svg>
+    </button>
+  </div>
+  <h2 class="archive-title">بایگانی ماهانه</h2>
+  <div id="archiveList" class="archive-list"></div>
+  <div id="archiveDetail" class="archive-detail"></div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
